@@ -1,0 +1,10 @@
+pub mod ai;
+pub mod app;
+pub mod cli;
+pub mod clipboard;
+pub mod config;
+pub mod diff;
+pub mod export;
+pub mod git;
+pub mod highlight;
+pub mod ui;
